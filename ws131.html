@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="author" content="ke2a14, ブイスアンフン">
+  <title>単位変換（長さ）簡易版</title>
+</head>
+<body onload="iniFocus()">
+  <h1>単位変換（長さ）</h1>
+  <h2>簡易版</h2>
+  <h3>※ 注意</h3>
+  <p>当ページは、授業・練習・設計等、精度を求められるものへの使用について一切保証しません。</p>
+  <form name="frmOne">
+    <input type="text" name="txtData" size="10">
+    <select name="selUnit"
+      onfocus="ex(this.form, this)"
+      onchange="ex(this.form, this)"
+      onblur="iniFocus()">
+      <option value="mm" selected>mm ミリメートル</option>
+      <option value="cm">cm センチメートル</option>
+      <option value="m">m メートル</option>
+      <option value="km">km キロメートル</option>
+      <option value="in">in インチ</option>
+      <option value="ft">ft フィート</option>
+      <option value="yd">yd ヤード</option>
+      <option value="ch">ch チェイン</option>
+      <option value="fur">fur ファーロング</option>
+      <option value="mile">mile マイル</option>
+    </select>
+  </form>
+  <hr>
+  <form name="frmTwo">
+    <input type="text" size="20" onfocus="iniFocus()">mm<br>
+    <input type="text" size="20" onfocus="iniFocus()">cm<br>
+    <input type="text" size="20" onfocus="iniFocus()">m<br>
+    <input type="text" size="20" onfocus="iniFocus()">km<br>
+    <input type="text" size="20" onfocus="iniFocus()">in<br>
+    <input type="text" size="20" onfocus="iniFocus()">ft<br>
+    <input type="text" size="20" onfocus="iniFocus()">yd<br>
+    <input type="text" size="20" onfocus="iniFocus()">ch<br>
+    <input type="text" size="20" onfocus="iniFocus()">fur<br>
+    <input type="text" size="20" onfocus="iniFocus()">mile<br>
+  </form>
+
+  <script src="./js/ws131.js"></script>
+</body>
+</html>

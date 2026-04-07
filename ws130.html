@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="author" content="ke2a14, ブイスアンフン">
+  <title>入力チェック</title>
+</head>
+<body>
+  <form name="frmOne" method="POST" action="https://hoge.ecc.ac.jp/touroku"
+        onsubmit="return checker(this);">
+    <table border="1">
+      <tr>
+        <td>お名前（ニックネームも可）：</td>
+        <td><input type="text" name="txtN" size="40"></td>
+      </tr>
+      <tr>
+        <td>Eメールアドレス：</td>
+        <td><input type="text" name="txtE" size="40"></td>
+      </tr>
+      <tr>
+        <td>Eメールアドレス（確認）：</td>
+        <td><input type="text" name="txtR" size="40"></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+          <input type="submit" value="無料登録">
+        </td>
+      </tr>
+    </table>
+  </form>
+  <script src="./js/ws130.js"></script>
+</body>
+</html>

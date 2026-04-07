@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meata charset="UTF-8">
+    <meta name="author" content="ke2a14, ブイスアンフン">
+    <title>こづかい計算</title>
+</head>
+<body>
+    <script src="./js/ws120.js">
+    </script>
+    <script >
+        let thisYMD=new Date(); //今日の日時
+        let nextY=thisYMD.getFullYear();//受給予定年
+        let nextM=thisYMD.getMonth();//受給予定月
+        //受給予定日
+        let nextD=1*prompt('こづかいは毎月何日にもらいますか',1);
+        //現在残金
+        let zankin=1*prompt('こづかいの残額はいくらですか？',0);
+
+        if(nextD<thisYMD.getDate()){
+            nextM++;
+        }
+        if(nextM>=11){
+            nextY++;
+            nextM=0;
+        }
+        //nextM%=12;
+        //受給予定日
+        let nextYMD=new Date(nextY,nextM,nextD);
+        //現在残金
+        let resiD= getDays(nextYMD,thisYMD);
+
+        document.writeln('現在日時'+getYMDString(thisYMD)+'-'
+        + thisYMD.getHours()+':'+thisYMD.getMinutes()+'<br>');
+        document.writeln('<br>'+getYMDString(nextYMD)+'まで残り'
+                         +resiD+'日です。<br>');
+        let zan='';//１日当たりの使えるこづかい
+        if(resiD==0){
+            zan='今日の受給まで'+zankin;
+        }else{
+            zan='１日当たり'+Math.floor(zankin/resiD);
+
+        }
+        document.writeln(zan+'円で頑張ってください。')
+
+    </script>
+</body>
+</html>

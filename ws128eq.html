@@ -1,0 +1,48 @@
+
+<HTML>
+	<HEAD>
+		<META content="Author" name="ZaydJMY">
+		<META http-equiv="Content-Style-Type" content="text/css">
+		<META http-equiv="Content-Script-Type" content="text/javascript">
+		<TITLE>j03c: 地震対策</TITLE>
+	</HEAD>
+	<BODY style="background-color:#000; color:#ff0; text-align:center;">
+		<H1>地震対策</H1>
+		<IMG src="./imgs/ws128eq.gif"><BR>
+		<H1>万全ですか？</H1>
+		<P>	まだならコチラへ<BR>
+			↓<BR>
+			<A href="javascript: window.self.close()"> 
+				<IMG src="./imgs/ws128ext.jpg">
+			</A>
+		</P>
+		<SCRIPT type="text/javascript">
+			//<!--
+				
+				var sW= window.self.innerWidth;
+				var sH= window.self.innerHeight;
+				var pW= window.parent.innerWidth;
+				var pH= window.parent.innerHeight;
+				var Lt= window.parent.screenLeft;
+				var Tp= window.parent.screenTop;
+				Lt+= (pW-sW)/2;
+				Tp+= (pH-sH)/2;
+				window.self.moveTo(Lt, Tp);
+				
+				function earthquake() {
+					for (i=7; i>0; i--) {
+						for (z=0; z<10; z++) {
+							window.self.moveBy(0,i);
+							window.self.moveBy(i,0);
+							window.self.moveBy(0,-i);
+							window.self.moveBy(-i,0);
+						}
+					}
+				}
+				window.setTimeout("earthquake()",500);
+				//window.self.close();
+			// -->
+			</SCRIPT>
+		</BODY>
+	</HTML>
+	

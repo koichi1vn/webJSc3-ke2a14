@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UFT-8">
+        <meta name="Athor" content="ke2a14,ブイスアンフン">
+        <title></title>
+</head>
+<body>
+    <form>
+        <input type="text" id="inp">
+        <button id="btnD">
+            <span style="color:red ;">入力反映</span>
+            click here to display!
+        </button>
+    </form>
+    <script>
+        let btn=document.getElementById('btnD');
+
+        btn.addEventListener('click',function(e){
+            let cTtxtC=e.currentTarget.textContent;
+            let tGtxtC=e.target.innerText;
+            let cTinrT=e.currentTarget.innerText;
+            let tGinrT=e.target.innerText;
+            let cTinrH=e.currentTarget.innerHTML;
+            let tGinrH=e.target.innerHTML;
+
+            document.writeln('<p>currentTargetのtextContent:'+cTtxtC+'</p>');
+            document.writeln('<p>targetのtextContent:'+tGtxtC+'</p>');
+            document.writeln('<p>currentTargetのinnerText:'+cTinrT+'</p>');
+            document.writeln('<p>targetのinnerText:'+tGinrT+'</p>');
+            document.writeln('<p>currentTargetのinnerHTML:'+cTinrH+'</p>');
+            document.writeln('<p>targetのinnerHTML:'+tGinrH+'</p><hr>');
+
+            let inpT=document.getElementById('inp');
+            let txtC=inpT.textContent;
+            let inrT=inpT.innerText;
+            let inrH=inpT.innerHTML;
+            document.writeln('<div>入力textContent:'+txtC+'</div>');
+            document.writeln('<div>入力innerText:'+inrT+'</div>');
+        });
+        
+    </script>
+</body>
+</html>

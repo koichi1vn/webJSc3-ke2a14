@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="ke2a99,ジュ・ミニョン+ke2a14, ブイスアンフン">
+        <title>経過日数</title>
+        <style>
+            #idY, #idM, #idD{  width: 50px;
+                                margin-right: 3px;
+                                margin-left: 2px;
+                                margin-bottom: 24px;
+            }
+        </style>
+    </head>
+    <body>
+        <form>  <p>起算日(1970年以降の日付)を入力</p>
+            <input type="text" name="yr" id="idY">年
+            <input type="text" name="mth" id="idM">月
+            <input type="text" name="dy" id="idD">日
+            <br>
+            <input type="button" value="計算" id="idBtn">
+        </form>
+        <br>
+        <div id="idDiv"></div>
+        <script src="./js/ws134.js"></script>
+    </body>
+</html>
